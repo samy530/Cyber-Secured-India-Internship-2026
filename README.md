@@ -65,7 +65,7 @@ This portfolio contains my assignment reports, technical notes, practical work a
 | # | Assignment | Documentation |
 |---|---|---|
 | 01 | Cyber Foundations: OS & Networking Essentials | [View Assignment](./Assignment-01-Cyber-Foundations/) |
-| 02 | AI in Cyber Security | Coming soon |
+| 02 | AI in Cyber Security |[View Assignment](./Assignment-02-AI-in-Cyber-Security/)  |
 | 03 | Reconnaissance | Coming soon |
 | 04 | Burp Suite | Coming soon |
 | 05 | Web Application Vulnerabilities | Coming soon |

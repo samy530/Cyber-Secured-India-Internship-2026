@@ -2,9 +2,15 @@
 
 ### Hands-on Cybersecurity Training & Internship Portfolio
 
+\<p align="center">   \<img src="[https://img.shields.io/badge/Program-2026-blue?style=for-the-badge](https://img.shields.io/badge/Program-2026-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Track-RPI-orange?style=for-the-badge](https://img.shields.io/badge/Track-RPI-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge](https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge)" /> \</p>
+
+\<p align="center">   \<a href="[https://github.com/samy530](https://github.com/samy530)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/samy-m-876832296/](https://www.linkedin.com/in/samy-m-876832296/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+
+---
+
 This repository documents my journey through the **Cybersecurity Training & Internship Program 2026**, organized by **Cyber Secured India, SafeSkillz Ltd. and Cyber Security Africa**.
 
-The program covers several areas of cybersecurity through theoretical lessons, practical exercises, hands-on labs and security challenges.
+The program combines theoretical learning with practical exercises, hands-on labs and cybersecurity challenges.
 
 This portfolio contains my assignment reports, technical notes, practical work and screenshots documenting my learning progress.
 
@@ -12,11 +18,15 @@ This portfolio contains my assignment reports, technical notes, practical work a
 
 ## Program Overview
 
-- **Program:** Cybersecurity Training & Internship Program 2026
-- **Organizers:** Cyber Secured India, SafeSkillz Ltd. & Cyber Security Africa
-- **Start Date:** September 2026
-- **Track:** RPI (Regular + Project Intern)
-- **Focus:** Cybersecurity, Penetration Testing, Network Security, AI Security, Digital Forensics and Cloud Security
+| Information        | Details                                                                                                 |
+| ------------------ | ------------------------------------------------------------------------------------------------------- |
+| **Program**        | Cybersecurity Training & Internship Program 2026                                                        |
+| **Organizers**     | Cyber Secured India, SafeSkillz Ltd. & Cyber Security Africa                                            |
+| **Start Date**     | September 2026                                                                                          |
+| **Track**          | RPI (Regular + Project Intern)                                                                          |
+| **Project Status** | Ongoing                                                                                                 |
+| **Focus**          | Cybersecurity, Penetration Testing, Network Security, AI Security, Digital Forensics and Cloud Security |
+
 
 ---
 

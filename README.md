@@ -2,9 +2,22 @@
 
 ### Hands-on Cybersecurity Training & Internship Portfolio
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Program-2026-blue?style=for-the-badge](https://img.shields.io/badge/Program-2026-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Track-RPI-orange?style=for-the-badge](https://img.shields.io/badge/Track-RPI-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge](https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge)" /> \</p>
 
-\<p align="center">   \<a href="[https://github.com/samy530](https://github.com/samy530)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/samy-m-876832296/](https://www.linkedin.com/in/samy-m-876832296/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Program-2026-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Track-RPI-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/samy530">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/samy-m-876832296/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
 
 ---
 

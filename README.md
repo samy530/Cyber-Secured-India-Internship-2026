@@ -67,9 +67,9 @@ This portfolio contains my assignment reports, technical notes, practical work a
 | 01 | Cyber Foundations: OS & Networking Essentials | [View Assignment](./Assignment-01-Cyber-Foundations/) |
 | 02 | AI in Cyber Security |[View Assignment](./Assignment-02-AI-in-Cyber-Security/)  |
 | 03 | Reconnaissance | [View Assignment](./Assignment-03-Reconnaissance/) |
-| 04 | Burp Suite | [View Assignment](./Assignment-04-Burp-Suite/) | dfd
+| 04 | Burp Suite | [View Assignment](./Assignment-04-Burp-Suite/) | 
 | 05 | Web Application Vulnerabilities | [View Assignment](./Assignment-05-Types-of-Injections-Broken-Authentication-Broken-Access-Control-CSRF-SSTI/) |
-| 06 | Nmap & Metasploit | Coming soon |
+| 06 | Nmap & Metasploit | [View Assignment](./Assignment-06-Nmap-Metasploit/) |
 | 07 | Linux Privilege Escalation | Coming soon |
 | 08 | Windows Privilege Escalation | Coming soon |
 | 09 | Android Pentesting (Static) | Coming soon |

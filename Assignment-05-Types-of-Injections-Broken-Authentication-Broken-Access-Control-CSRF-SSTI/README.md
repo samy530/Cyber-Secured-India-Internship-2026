@@ -175,8 +175,7 @@ After entering the victim's credentials, I navigated directly to `/my-account` w
 
 **Screenshot:**
 
-![Broken Authentication — Lab Evidence](./broken-authentication/screenshot-01.png)
-
+![Broken Authentication — Lab Evidence](./broken-authentification/screenshot-01.png) 
 ---
 
 # 3. Broken Access Control

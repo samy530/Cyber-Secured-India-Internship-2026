@@ -70,7 +70,7 @@ This portfolio contains my assignment reports, technical notes, practical work a
 | 04 | Burp Suite | [View Assignment](./Assignment-04-Burp-Suite/) | 
 | 05 | Web Application Vulnerabilities | [View Assignment](./Assignment-05-Types-of-Injections-Broken-Authentication-Broken-Access-Control-CSRF-SSTI/) |
 | 06 | Nmap & Metasploit | [View Assignment](./Assignment-06-Nmap-Metasploit/) |
-| 07 | Linux Privilege Escalation | Coming soon |
+| 07 | Linux Privilege Escalation | [View Assignment](./Assignment-07-Linux-Privilege-Escalation/) |
 | 08 | Windows Privilege Escalation | Coming soon |
 | 09 | Android Pentesting (Static) | Coming soon |
 | 10 | Android Pentesting (Dynamic) | Coming soon |

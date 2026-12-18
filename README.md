@@ -71,9 +71,8 @@ This portfolio contains my assignment reports, technical notes, practical work a
 | 05 | Web Application Vulnerabilities | [View Assignment](./Assignment-05-Types-of-Injections-Broken-Authentication-Broken-Access-Control-CSRF-SSTI/) |
 | 06 | Nmap & Metasploit | [View Assignment](./Assignment-06-Nmap-Metasploit/) |
 | 07 | Linux Privilege Escalation | [View Assignment](./Assignment-07-Linux-Privilege-Escalation/) |
-| 08 | Windows Privilege Escalation | Coming soon |
-| 09 | Android Pentesting (Static) | Coming soon |
-| 10 | Android Pentesting (Dynamic) | Coming soon |
+| 08-09 | Android Pentesting (Static & Dynamic) | Coming soon |
+| 09 | Android Pentesting (Dynamic) | Coming soon |
 | 11 | iOS Pentesting | Coming soon |
 | 12 | OSINT and Dark Web Recon | Coming soon |
 | 13 | Cloud Security: Fundamentals & Defense | Coming soon |

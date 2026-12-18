@@ -68,7 +68,7 @@ This portfolio contains my assignment reports, technical notes, practical work a
 | 02 | AI in Cyber Security |[View Assignment](./Assignment-02-AI-in-Cyber-Security/)  |
 | 03 | Reconnaissance | [View Assignment](./Assignment-03-Reconnaissance/) |
 | 04 | Burp Suite | [View Assignment](./Assignment-04-Burp-Suite/) | dfd
-| 05 | Web Application Vulnerabilities | Coming soon |
+| 05 | Web Application Vulnerabilities | [View Assignment](./Assignment-05-Types-of-Injections-Broken-Authentication-Broken-Access-Control-CSRF-SSTI/) |
 | 06 | Nmap & Metasploit | Coming soon |
 | 07 | Linux Privilege Escalation | Coming soon |
 | 08 | Windows Privilege Escalation | Coming soon |

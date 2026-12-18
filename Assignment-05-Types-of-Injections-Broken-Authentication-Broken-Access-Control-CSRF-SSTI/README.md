@@ -56,7 +56,7 @@ By injecting `' OR 1=1--` into the category parameter, I bypassed the `released 
 
 **Screenshot:**
 
-![SQL Injection — Hidden Data](./screenshots/sql-injection/lab-01.png)
+![SQL Injection — Hidden Data](./sql-injection/lab-01.png)
 
 ## Lab 2 — SQL Injection Vulnerability Allowing Login Bypass
 
@@ -85,7 +85,7 @@ This allowed me to authenticate as the administrator without providing valid cre
 
 **Screenshot:**
 
-![SQL Injection — Login Bypass](./screenshots/sql-injection/lab-02.png)
+![SQL Injection — Login Bypass](./sql-injection/lab-02.png)
 
 ## Lab 3 — SQL Injection Attack, Querying the Database Type and Version on Oracle
 
@@ -113,7 +113,7 @@ By using a UNION SELECT statement to query the `v$version` view, I retrieved the
 
 **Screenshot:**
 
-![SQL Injection — Oracle Database Enumeration](./screenshots/sql-injection/lab-03.png)
+![SQL Injection — Oracle Database Enumeration](./sql-injection/lab-03.png)
 
 ---
 
@@ -175,7 +175,7 @@ After entering the victim's credentials, I navigated directly to `/my-account` w
 
 **Screenshot:**
 
-![Broken Authentication — Lab Evidence](./screenshots/broken-authentication/screenshot-01.png)
+![Broken Authentication — Lab Evidence](./broken-authentication/screenshot-01.png)
 
 ---
 
@@ -233,7 +233,7 @@ By changing the cookie value from `Admin=false` to `Admin=true`, I was able to g
 
 **Screenshot:**
 
-![Broken Access Control — Lab Evidence](./screenshots/broken-access-control/screenshot-01.png)
+![Broken Access Control — Lab Evidence](./broken-access-control/screenshot-01.png)
 
 ---
 
@@ -295,7 +295,7 @@ This demonstrated that relying on HTTP method-specific validation can leave an a
 
 **Screenshot:**
 
-![CSRF — Lab Evidence](./screenshots/csrf/screenshot-01.png)
+![CSRF — Lab Evidence](./csrf/screenshot-01.png)
 
 ---
 
